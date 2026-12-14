@@ -1,0 +1,12 @@
+.section-posts {
+  padding-block: 1rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.section-posts p {
+  color: var(--muted);
+}
+
+.section-posts h2 {
+  font-size: 1.25rem;
+}

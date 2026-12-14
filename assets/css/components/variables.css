@@ -1,0 +1,8 @@
+:root {
+  --bg: #fff;
+  --text: #222;
+  --muted: #666;
+  --line: #ddd;
+  --accent: #0645ad;
+  --fontBody: system-ui, sans-serif;
+}

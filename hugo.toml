@@ -1,0 +1,24 @@
+baseURL = 'https://example.org/'
+locale = 'en-US'
+title = 'Webfolio'
+
+[menus]
+  [[menus.main]]
+    name = 'Inicio'
+    pageRef = '/'
+    weight = 10
+
+  [[menus.main]]
+    name = 'Blog'
+    pageRef = '/posts'
+    weight = 20
+
+  [[menus.main]]
+    name = 'Etiquetas'
+    pageRef = '/tags'
+    weight = 30
+
+[module]
+  [module.hugoVersion]
+    extended = false
+    min = '0.146.0'
