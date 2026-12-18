@@ -1,37 +1,34 @@
 +++
+# Dates
 title = 'Inicio'
 date = 2023-01-01T08:00:00-07:00
 draft = false
+
+# Info hero
+location = '👋️ Hello! Welcome to my porfolio'
 name = 'John Doe'
-role = 'Desarrollador web & diseñador de producto'
-summary = 'Diseño y construyo experiencias digitales claras, útiles y cuidadas hasta el último detalle.'
-location = 'Remoto · Disponible para proyectos'
+summary = 'I design and build clear, useful, and <span>carefull crafted digital experiences</span> — where every detail matters, from the first idea to the final pixel.'
 email = 'johndoe@mail.com'
-statsSummary = 'De la primera idea al último detalle: diseño y desarrollo con el mismo cuidado.'
-yearsExperience = '5+'
-projectsCompleted = '12'
-technologiesCount = '8'
-technologies = ['HTML', 'CSS', 'JavaScript', 'TypeScript', 'React', 'Node.js', 'Figma', 'Git']
+contact = 'Contact me'
+proyects = 'View projects'
+pytitle = 'Built to solve problems'
 
-[[experience]]
-role = 'Desarrollador independiente'
-period = '2022 — Actualidad'
-description = 'Colaboro con equipos y profesionales para llevar productos web desde la idea hasta su lanzamiento.'
+# Sections: Proyects
+titleOne = 'Webfolio — Hugo Theme'
+linkOne = 'https://example.com/'
+textOne = 'A minimalist theme for Hugo designed for portfolios and personal blogs, with fast loading, carefully crafted typography, and modular sections that are easy to configure from `hugo.toml`.'
 
-[[experience]]
-role = 'Desarrollador front-end'
-period = '2020 — 2022'
-description = 'Construí interfaces responsive y componentes reutilizables para productos digitales.'
+# Footer
+## Legal
+fLinkOne = 'https://example.com/'
+fTextOne = 'Privacy Policy'
 
-[[projects]]
-name = 'Norte Studio'
-category = 'Identidad & sitio web'
-description = 'Un sitio editorial para un estudio creativo, con una identidad visual cálida y una experiencia sencilla.'
-stack = 'Diseño · Desarrollo'
+fLinkTwo = 'https://example.com/'
+fTextTwo = 'Terms of Service'
 
-[[projects]]
-name = 'Forma'
-category = 'Producto digital'
-description = 'Una experiencia de gestión que organiza tareas y ayuda a los equipos a mantener el foco.'
-stack = 'UI · React'
+fLinkThree = 'https://example.com/'
+fTextThree = 'Cookie Policy'
+
+fLinkFour = 'https://example.com/'
+fTextFour = 'Disclaimer'
 +++

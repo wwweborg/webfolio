@@ -1,0 +1,81 @@
+.portfolio-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 10rem 0;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+.profile-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20%;
+}
+
+.availability {
+    margin: 2rem 0 0 0;
+}
+
+.hero-copy > h2 {
+    font-family: 'Google Sans';
+    font-weight: 500;
+    font-size: 4rem;
+    letter-spacing: -1.8px;
+    margin: 0;
+}
+
+.hero-summary {
+    margin: 0 25rem;
+}
+
+.hero-summary > span {
+    background: #006eff79;
+    padding: 0.12em 0.28em;
+    border-radius: 0.25em;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+}
+
+.hero-actions {
+    display: flex;
+    gap: .8rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.hero-actions > a {
+    text-decoration: none;
+}
+
+.contact-link {
+    background-color: #006FFF;
+    color: #FFF;
+    padding: .6rem 1rem;
+    border-radius: 5rem;
+    font-weight: 500;
+    transition: ease 0.4s;
+}
+
+.contact-link:hover {
+    background-color: #004db3;
+}
+
+.projects-link {
+    background-color: #F0F0F0;
+    color: #191919;
+    padding: .6rem 1rem;
+    border-radius: 5rem;
+    font-weight: 500;
+    transition: ease 0.4s;
+}
+
+.projects-link:hover {
+    background-color: #b6b5b5;
+}

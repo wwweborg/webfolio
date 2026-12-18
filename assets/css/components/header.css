@@ -1,32 +1,57 @@
 header {
+  position: fixed;
+  width: 100%;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: 50;
+  padding: 1rem 2rem;
+  background-color: var(--bg);
   display: flex;
-  flex-wrap: wrap;
   justify-content: space-between;
   align-items: center;
-  gap: 1rem;
-  padding-block-end: 1rem;
-  border-block-end: 1px solid var(--line);
+  box-shadow: 5px 5px 6px var(--bg);
 }
 
 header h1 {
   margin: 0;
-  font-size: 1.25rem;
+  font-size: 1.5rem;
+  font-family: 'Google Sans';
+  font-weight: 500;
 }
 
 header nav ul {
   display: flex;
-  flex-wrap: wrap;
   gap: 1rem;
-  margin: 0;
+  margin: 0 4rem;
   padding: 0;
   list-style: none;
 }
 
 header nav a {
-  color: inherit;
+  color: var(--muted);
+  text-decoration: none;
 }
 
-header a:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 3px;
+header nav a.active,
+header nav a.ancestor {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35rem;
+}
+
+header nav a:hover {
+  color: var(--text);
+}
+
+header nav a.active:hover,
+header nav a.ancestor:hover {
+  color: var(--accent);
+}
+
+.h-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .8rem;
 }

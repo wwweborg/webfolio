@@ -1,1 +1,9 @@
-<p>Copyright {{ now.Year }}. All rights reserved.</p>
+<p class="dot">I am</p>
+<h2 class="f-name">{{ .Params.name }}</h2>
+
+<div class="f-links">
+    <li><a href="{{ .Params.fLinkOne }}">{{ .Params.fTextOne }}</a></li>
+    <li><a href="{{ .Params.fLinkTwo }}">{{ .Params.fTextTwo }}</a></li>
+    <li><a href="{{ .Params.fLinkThree }}">{{ .Params.fTextThree }}</a></li>
+    <li><a href="{{ .Params.fLinkFour }}">{{ .Params.fTextFour }}</a></li>
+</div>

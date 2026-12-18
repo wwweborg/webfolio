@@ -11,22 +11,22 @@
       <script src="/js/main.js"></script>
 
 
-	<meta name="generator" content="Hugo 0.172.2">
+	<meta name="generator" content="Hugo 0.172.3">
 </head>
-<body class="home-page">
+<body data-custom-cursor="false" class="home-page">
   <header>
-    <h1>Webfolio</h1>
+    <h1 class="h-title">Webfolio</h1>
 
   <nav aria-label="Navegación principal">
     <ul>
     <li>
-      <a aria-current="page" class="active" href="/">Inicio</a>
+      <a aria-current="page" class="active" href="/">Home</a>
     </li>
     <li>
-      <a href="/posts/">Blog</a>
+      <a href="/posts/">Articles</a>
     </li>
     <li>
-      <a href="/tags/">Etiquetas</a>
+      <a href="/tags/">About me</a>
     </li>
     </ul>
   </nav>
@@ -38,108 +38,43 @@
   <div class="portfolio-grid">
     <section class="portfolio-hero">
       <div class="hero-copy">
-        <p class="availability">Remoto · Disponible para proyectos</p>
-        <h1>John Doe</h1>
-        <p class="hero-summary">Diseño y construyo experiencias digitales claras, útiles y cuidadas hasta el último detalle.</p>
+        <img class="profile-image" src="/images/avatar.webp" alt="Retrato de John Doe" width="100" height="100">
+        <p class="availability">👋️ Hello! Welcome to my porfolio</p>
+        <h2>John Doe</h2>
+        <p class="hero-summary">I design and build clear, useful, and <span>carefull crafted digital experiences</span> — where every detail matters, from the first idea to the final pixel.</p>
         <div class="hero-actions">
-          <a class="contact-link" href="mailto:johndoe@mail.com">Hablemos <span aria-hidden="true">↗</span></a>
-          <a class="projects-link" href="#projects">Ver proyectos</a>
-        </div>
-      </div>
-      <img class="profile-image" src="/images/avatar.webp" alt="Retrato de John Doe" width="200" height="200">
-      <span class="hero-index" aria-hidden="true">01 / PORTFOLIO</span>
-    </section>
-
-    <section class="portfolio-stats" aria-labelledby="stats-title">
-      <div class="card-heading">
-        <p class="eyebrow">Un poco de contexto</p>
-        <h2 id="stats-title">En números</h2>
-      </div>
-      <p class="stats-summary">De la primera idea al último detalle: diseño y desarrollo con el mismo cuidado.</p>
-      <div class="stats-list">
-        <div class="stat">
-          <strong>5&#43;</strong>
-          <span>años de experiencia</span>
-        </div>
-        <div class="stat">
-          <strong>12</strong>
-          <span>proyectos realizados</span>
-        </div>
-        <div class="stat">
-          <strong>8</strong>
-          <span>tecnologías en mi stack</span>
+          <a class="contact-link btn" href="mailto:johndoe@mail.com">Contact me</a>
+          <a class="projects-link btn" href="#projects">View projects</a>
         </div>
       </div>
     </section>
 
-    <section class="portfolio-experience" aria-labelledby="experience-title">
-      <div class="card-heading">
-        <p class="eyebrow">Mi recorrido</p>
-        <h2 id="experience-title">Experiencia</h2>
+    <section class="wf-proyects">
+      <div class="descriptions">
+        <p class="ds-enter">ALL PROYECTS</p>
+        <h3 class="ds-title">Built to solve problems</h3>
       </div>
-      <div class="experience-list">
-        
-          <article class="experience-item">
-            <p class="experience-period">2022 — Actualidad</p>
-            <h3>Desarrollador independiente</h3>
-            <p>Colaboro con equipos y profesionales para llevar productos web desde la idea hasta su lanzamiento.</p>
-          </article>
-        
-          <article class="experience-item">
-            <p class="experience-period">2020 — 2022</p>
-            <h3>Desarrollador front-end</h3>
-            <p>Construí interfaces responsive y componentes reutilizables para productos digitales.</p>
-          </article>
-        
-      </div>
-    </section>
-
-    <section class="portfolio-tech" aria-labelledby="tech-title">
-      <div class="card-heading">
-        <p class="eyebrow">Herramientas de trabajo</p>
-        <h2 id="tech-title">Mi stack</h2>
-      </div>
-      <ul class="tech-list">
-        
-          <li>HTML</li>
-        
-          <li>CSS</li>
-        
-          <li>JavaScript</li>
-        
-          <li>TypeScript</li>
-        
-          <li>React</li>
-        
-          <li>Node.js</li>
-        
-          <li>Figma</li>
-        
-          <li>Git</li>
-        
-      </ul>
-    </section>
-
-    <section class="portfolio-projects" id="projects" aria-labelledby="projects-title">
-      <div class="card-heading">
-        <p class="eyebrow">Trabajo seleccionado</p>
-        <h2 id="projects-title">Proyectos</h2>
-      </div>
-      <div class="project-list">
-        
-          <article class="project-item">
-            <p class="project-category">Identidad &amp; sitio web</p>
-            <h3>Norte Studio</h3>
-            <p class="project-description">Un sitio editorial para un estudio creativo, con una identidad visual cálida y una experiencia sencilla.</p>
-            <p class="project-stack">Diseño · Desarrollo</p>
-          </article>
-        
-          <article class="project-item">
-            <p class="project-category">Producto digital</p>
-            <h3>Forma</h3>
-            <p class="project-description">Una experiencia de gestión que organiza tareas y ayuda a los equipos a mantener el foco.</p>
-            <p class="project-stack">UI · React</p>
-          </article>
+      <div class="proyects">
+        <div class="py one">
+          <img class="projects-img" src="/images/logo.png" alt="Image proyect">
+          <h3><a href="https://example.com/">Webfolio — Hugo Theme</a></h3>
+          <p>A minimalist theme for Hugo designed for portfolios and personal blogs, with fast loading, carefully crafted typography, and modular sections that are easy to configure from <code>hugo.toml</code>.</p>
+        </div>
+        <div class="py one">
+          <img class="projects-img" src="/images/logo.png" alt="Image proyect">
+          <h3><a href="https://example.com/">Webfolio — Hugo Theme</a></h3>
+          <p>A minimalist theme for Hugo designed for portfolios and personal blogs, with fast loading, carefully crafted typography, and modular sections that are easy to configure from <code>hugo.toml</code>.</p>
+        </div>
+        <div class="py one">
+          <img class="projects-img" src="/images/logo.png" alt="Image proyect">
+          <h3><a href="https://example.com/">Webfolio — Hugo Theme</a></h3>
+          <p>A minimalist theme for Hugo designed for portfolios and personal blogs, with fast loading, carefully crafted typography, and modular sections that are easy to configure from <code>hugo.toml</code>.</p>
+        </div>
+        <div class="py one">
+          <img class="projects-img" src="/images/logo.png" alt="Image proyect">
+          <h3><a href="https://example.com/">Webfolio — Hugo Theme</a></h3>
+          <p>A minimalist theme for Hugo designed for portfolios and personal blogs, with fast loading, carefully crafted typography, and modular sections that are easy to configure from <code>hugo.toml</code>.</p>
+        </div>
         
       </div>
     </section>
@@ -147,8 +82,15 @@
 
   </main>
   <footer>
-    <p>Copyright 2026. All rights reserved.</p>
+    <p class="dot">I am</p>
+<h2 class="f-name">John Doe</h2>
 
+<div class="f-links">
+    <li><a href="https://example.com/">Privacy Policy</a></li>
+    <li><a href="https://example.com/">Terms of Service</a></li>
+    <li><a href="https://example.com/">Cookie Policy</a></li>
+    <li><a href="https://example.com/">Disclaimer</a></li>
+</div>
   </footer>
 </body>
 </html>

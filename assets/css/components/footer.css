@@ -1,10 +1,44 @@
 footer {
   padding-block-start: 1rem;
-  border-block-start: 1px solid var(--line);
   color: var(--muted);
-  font-size: 0.875rem;
+  background-color: var(--footer-color);
 }
 
-footer p {
+.dot {
+  text-align: center;
+  font-weight: 400;
+  color: #D0D0D0;
   margin: 0;
+  font-size: 2rem;
+}
+
+.f-name {
+  font-family: 'Google Sans';
+  font-weight: 500;
+  font-size: 10rem;
+  text-align: center;
+  margin: 0;
+  color: #fff;
+  margin-top: 0;
+  line-height: 1;
+}
+
+.copy {
+  text-align: center;
+  color: #969696;
+  margin: 0;
+}
+
+.f-links {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  gap: 2rem;
+  text-align: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+footer a {
+  color: #fff;
 }

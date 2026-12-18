@@ -3,7 +3,7 @@
 <head>
   {{ partial "head.html" . }}
 </head>
-<body{{ if .IsHome }} class="home-page"{{ end }}>
+<body data-custom-cursor="{{ site.Params.customCursor }}"{{ if .IsHome }} class="home-page"{{ end }}>
   <header>
     {{ partial "header.html" . }}
   </header>

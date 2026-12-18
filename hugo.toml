@@ -2,19 +2,22 @@ baseURL = 'https://example.org/'
 locale = 'en-US'
 title = 'Webfolio'
 
+[params]
+  customCursor = false
+
 [menus]
   [[menus.main]]
-    name = 'Inicio'
+    name = 'Home'
     pageRef = '/'
     weight = 10
 
   [[menus.main]]
-    name = 'Blog'
+    name = 'Articles'
     pageRef = '/posts'
     weight = 20
 
   [[menus.main]]
-    name = 'Etiquetas'
+    name = 'About me'
     pageRef = '/tags'
     weight = 30
 

@@ -1,8 +1,10 @@
 :root {
-  --bg: #fff;
+  --bg: #FFF;
   --text: #222;
   --muted: #666;
   --line: #ddd;
   --accent: #0645ad;
   --fontBody: system-ui, sans-serif;
+  --color-hero: #FFF;
+  --footer-color: #191919;
 }
